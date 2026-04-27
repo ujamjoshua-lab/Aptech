@@ -1,0 +1,716 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Basic header styling */
+header {
+    background-color: #f8f9fa; /* example background */
+    padding: 10px 20px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto; /* optional: center content on large screens */
+}
+
+/* Push the navigation to the right */
+.navbar {
+    margin-left: auto;
+}
+
+/* Style the navigation list horizontally */
+.nav-links {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    margin: 0 15px; /* space between links */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+.nav-links a:hover {
+    color: #f39c12; /* example hover color */
+}
+
+/* "Join us" button styling */
+.nav-btn {
+    margin-left: 60px; /* extra space between nav and button */
+}
+
+.btn {
+    background-color: #fff;
+    border:1px solid #f39c12;
+    color: #f39c12;
+    padding: 10px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+
+
+.btn:hover {
+    background-color: #f39c12;
+    color: #fff;
+    border:1px solid #f39c12;
+}
+
+/*hero section*/
+
+.hero{
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-container{
+    max-width: 1200px;
+    align-items: center;
+    justify-content: center;
+    color: #f8f9fa;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    padding: 80px 20px;
+    height: 100%;
+}
+
+.hero h1{
+    font-size: 60px;
+    font-weight: 800;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.hero p{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 300;
+}
+
+/*full-stack section*/
+
+.full-stack{
+    padding: 80px 20px;
+}
+
+.full-stack-container{
+    margin: 0 auto;
+    max-width: 1280px;
+}
+
+.full-grid{
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.full-card{
+    background: #fff;
+    padding: 20px;
+    border-radius: 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);  
+    border: 1px solid #f2f0ec;
+}
+
+.full-grid h2{
+    font-size: 40px;
+    color: #f39c12;
+    margin-bottom: 30px;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.full-grid p{
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.full-stack-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-top: 50px;
+}
+
+.full-stack-card{
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+     border: 1px solid #f2f0ec;
+}
+
+.full-stack-icon{
+    font-size: 25px;
+    font-weight: 400;
+    margin-bottom: 15px;
+    background:  #e9f0fd;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    justify-content: center;
+    border: 1px solid #f6f5f5;
+
+}
+
+.full-stack-card h3{
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.full-stack-card p{
+    font-size: 16px;
+
+}
+/*course description*/
+
+.course{
+    padding: 80px 0;
+    background: #ede6da;
+}
+
+.course-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+
+.course-category{
+    text-transform: uppercase;
+    letter-spacing: 1.3px;
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #f39c12;
+}
+
+.course h2{
+    font-size: 40px;
+    color: #333;
+    font-weight: 600;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.course-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.course-card{
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+    transition: transform 0.3s;
+    border: 1px solid #f6f5f5;
+}
+
+.course-card img{
+    object-fit: cover;
+    width: 40px;
+    height: auto;
+}
+
+.course-card:hover{
+    transform: translateY(-3px);
+}
+
+.course-card h3{
+    color: #333;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.course-card p{
+    font-size: 16px;
+    color: #333;
+}
+
+.course-icon{
+    font-size: 25px;
+    font-weight: 500;
+    background: #e9f0fd;
+    margin-bottom: 15px;
+    display: flex;
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+.course-icon img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/*tech section*/
+
+.tech{
+    padding: 80px 0;
+    background-image: url(images/fullstack.jpg);
+    background-position: center;
+    background-repeat: repeat;
+    background-size: cover;
+    position: relative;
+    background-attachment: fixed;
+  
+    
+}
+
+.tech-container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tech-categoty{
+    text-transform: uppercase;
+    letter-spacing: 1.3px;
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #fff;
+}
+
+.tech h2{
+    font-size: 45px;
+    font-weight: 500;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 50px;
+    color: #e9f0fd;
+}
+
+.stack{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.stack-row{
+    background: #f2f0ec;
+    padding: 10px 18px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+    gap: 8px;
+    display: flex;
+    font-size: 18px;
+    font-weight: 500;
+    font-family: 'Times New Roman', Times, serif;
+    border: 1px solid #e9f0fd;
+}
+
+.stack-row:hover{
+    transform: translateY(-2px);
+    transition: all 0.2s;
+}
+
+/*pakage section*/
+
+.package{
+    padding: 80px 0;
+    background: #ede6da;
+}
+
+.package-container{
+    margin: 0 auto;
+    max-width: 1280px;
+}
+
+.package-catagory{
+     text-transform: uppercase;
+    letter-spacing: 1.3px;
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #f39c12;
+}
+
+.package h2{
+    font-size: 45px;
+    font-weight: 500;
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: 50px;
+}
+
+.packages-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 70px;
+    margin-top: 30px;
+}
+
+.packages-card{
+    background: #f2f0ec;
+    padding: 20px;
+     border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
+    border: 1px solid #f6f5f5;
+}
+
+.packages-card h3{
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.packages-card p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #333;
+}
+
+.packages-card p span{
+    color: red;
+}
+
+.packages-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.packages-card li{
+    text-decoration: none;
+    list-style: none;
+    margin-bottom: 10px; 
+    font-size: 18px; 
+}
+
+/*course-outline*/
+
+.outline{
+    padding: 80px 0;
+
+}
+
+.outline-container{
+    margin: 0 auto;
+    max-width: 1280px;
+  
+}
+
+.outline h2{
+    font-size: 45px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 500;
+}
+.outline p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1.3px;
+    margin-bottom: 10px;
+    color: #f39c12;
+}
+/* make tables responsive and centered */
+table{
+    width: 100%;               /* stretch to container width */
+    max-width: 800px;          /* limit on large screens */
+    margin: 30px auto;         /* center horizontally and add top spacing */
+    border-collapse: collapse;
+    font-size: 18px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    background: #fff;
+}
+
+/* wrapper class for responsive overflow */
+.table-responsive{
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* cell padding adjusted for modern look */
+th, td{
+    padding: 15px 20px;
+}
+
+/* smaller screens tweaks */
+@media (max-width: 600px) {
+    table {
+        font-size: 16px;
+    }
+    th, td {
+        padding: 12px 10px;
+    }
+}
+
+th{
+    background-color: #e29a25;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #f8f9fa;
+    letter-spacing: 2px;
+    /* padding handled by general th,td rule */
+}
+
+td{
+    background-color: #fff;
+    border: 1px solid #ddd;
+    /* padding handled by general th,td rule */
+}
+
+/* zebra striping for alternating rows */
+tbody tr:nth-child(even) td {
+    background-color: #f7f7f7;
+}
+
+tbody tr:hover td{
+    background-color: rgba(219, 215, 215, 0.8); 
+    transition: background-color 0.3s ease;
+}
+
+/*related course section*/
+
+.related-course{
+    padding: 80px 0;
+    background: #ede6da;
+}
+
+.related-container{
+    margin: 0 auto;
+    max-width: 1280px;
+}
+
+.related-course h2{
+    font-size: 40px;
+    margin-bottom: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #111;
+    text-align: center;
+}
+
+.related-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    
+}
+
+/* Ensure card images are consistently sized and not overly tall/wide */
+.related-course .course-card img,
+.course-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: block;
+}
+
+/*from style.css course section*/
+.course-card{
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    color: #333;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.course-category{
+    text-transform: uppercase;
+    line-height: 1.7;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+    color: #7a9aaa;
+    font-size: 14px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.course-head{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px; 
+    font-weight: 700; 
+    line-height: 1.25;
+    margin-bottom: 15px;
+}
+
+.course-p{
+     font-size: 15px; color: #333;
+     line-height: 1.7;
+     margin-bottom: 18px;
+     flex: 1;
+}
+
+.card-topics{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 15px;
+}
+
+.topic-tag{
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    background: rgba(57, 53, 53, 0.04);
+    border: 1px solid rgba(255,255,255,0.07);
+}
+
+.course-plan{
+    display: flex;
+    align-items: center;
+    border-top: 1px solid #c5ced8;
+    padding-top: 20px;
+    color: #f39c12;
+    justify-content: space-between;
+}
+
+.btn-course{
+    display: inline-block;
+    background-color: #fff;
+    border:1px solid #f39c12;
+    color: #f39c12;
+    padding: 10px 12px;
+    border-radius: 40px;
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+    font-weight: 300;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+
+.btn-course:hover {
+    background-color: #f39c12;
+    color: #fff;
+    border:1px solid #f39c12;
+}
+
+.related-btn{
+    background-color: #f39c12;
+    color: #fff;
+    padding: 18px 10px;
+    margin-top: 20px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    font-size: 18px;
+    font-weight: 400;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.related-btn:hover{
+    background-color: #e29f32;
+}
+
+
+/*footer section*/
+.footer{
+    background-color: #111;
+    padding: 40px 0;
+    color: #fff;
+}
+
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+
+.footer-col h3{
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.footer-col p{
+    font-size: 16px;
+    color: #fff;
+    margin-top: 40px;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+.footer-col ul{
+    list-style: none;
+}
+
+.footer-col ul li{
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a{
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-col ul li a:hover{
+    color: #f39c12;
+}
+
+.social-links{
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-links a{
+    color: #fff;
+    font-size: 25px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover{
+    color: #f39c12;
+}
+
+
+.footer-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #fff;
+    border-top: 1px solid #eeefef;
+    padding-top: 40px;
+}
+
+.footer-left{
+    text-align: left;
+    flex: 1;
+}
+
+.copyright{
+    text-align: center;
+    flex: 1
+}
+
+.footer-right{
+    text-align: right;
+    flex: 1;
+}
+
